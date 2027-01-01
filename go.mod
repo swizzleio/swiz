@@ -1,6 +1,6 @@
 module github.com/swizzleio/swiz
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/AlecAivazis/survey/v2 v2.3.6
@@ -14,8 +14,7 @@ require (
 	github.com/spf13/afero v1.9.5
 	github.com/stretchr/testify v1.8.4
 	github.com/urfave/cli/v2 v2.25.1
-	golang.org/x/text v0.9.0
-	gopkg.in/yaml.v2 v2.2.8
+	golang.org/x/text v0.39.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
